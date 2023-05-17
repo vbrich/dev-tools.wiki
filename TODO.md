@@ -1,2 +1,4 @@
-* Create a backend for our openai
-* Fix routing issue with ghpages
+
+* Create proper backend for our openai (currently replit)
+* Get signin working
+* 
